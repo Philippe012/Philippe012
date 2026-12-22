@@ -38,9 +38,9 @@
 <sub>Chunking, embeddings, vector search, grounded answers</sub>
 </td>
 <td width="25%" align="center" valign="top">
-<img src="https://skillicons.dev/icons?i=pytorch" width="44" alt=""/><br/>
-<b>Computer Vision</b><br/>
-<sub>Labeling to deployment, models that run on live traffic</sub>
+<img src="https://skillicons.dev/icons?i=cpp" width="44" alt=""/><br/>
+<b>GPU & CUDA</b><br/>
+<sub>CUDA kernels, profiling, LLM inference on real hardware</sub>
 </td>
 <td width="25%" align="center" valign="top">
 <img src="https://skillicons.dev/icons?i=postgres" width="44" alt=""/><br/>
@@ -66,6 +66,30 @@
 <tr>
 <td width="50%" valign="top">
 
+#### Roboverse
+CUDA kernels and an LLM inference stack for a 4 GB laptop GPU. Matrix multiply tuned step by step from 556 to 1,990 GFLOP/s and verified against cuBLAS; memory-bound kernels reach 90% of peak bandwidth. Includes softmax, RMSNorm, INT4 GEMV and attention kernels.
+
+`CUDA C++` `cuBLAS` `CMake` `PyTorch` `Nsight`
+
+<a href="https://github.com/Philippe012/roboverse"><img src="https://img.shields.io/badge/Open_repo-0F172A?style=flat-square&logo=github&logoColor=white" alt="Repo"/></a>
+<img src="https://img.shields.io/badge/SGEMM-1%2C990_GFLOP%2Fs-2563EB?style=flat-square" alt="SGEMM"/>
+<img src="https://img.shields.io/badge/bandwidth-90%25_of_peak-16A34A?style=flat-square" alt="Bandwidth"/>
+
+</td>
+<td width="50%" valign="top">
+
+#### Ijwi AI
+Live Kinyarwanda subtitles and a sign-language avatar for Rwanda Broadcasting Agency, so Deaf and hard-of-hearing viewers can follow the news. Speech goes to text, then to Rwandan Sign Language in sync.
+
+`PyTorch` `Speech-to-Text` `NLP` `TypeScript`
+
+<img src="https://img.shields.io/badge/Winner-AI_for_Public_Good-16A34A?style=flat-square" alt="Winner"/>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
 #### MCP Agent Lab
 A coding agent that explores a repo, edits files, runs tests and reads diffs, all through MCP tool calls. Separate verifier and golden reference, so the score can't be faked.
 
@@ -77,16 +101,27 @@ A coding agent that explores a repo, edits files, runs tests and reads diffs, al
 </td>
 <td width="50%" valign="top">
 
-#### OperIQ
-An assistant that plugs into company documents and databases, then answers questions and breaks down reports. RAG for knowledge, MCP for actions.
+#### AfriCogniBench
+An 1,800-item benchmark that checks whether AI models know what they don't know, run against models from several labs. Built for Kaggle's *Measuring Progress Toward AGI*.
 
-`FastAPI` `React` `Azure OpenAI` `Vector DB`
+`Benchmark Design` `Evaluation` `Python`
 
-<img src="https://img.shields.io/badge/building-D97706?style=flat-square" alt="Building"/>
+<a href="https://github.com/Philippe012/africognibench"><img src="https://img.shields.io/badge/Open_repo-0F172A?style=flat-square&logo=github&logoColor=white" alt="Repo"/></a>
+<a href="https://www.kaggle.com/philippemugisha"><img src="https://img.shields.io/badge/Kaggle-0F172A?style=flat-square&logo=kaggle&logoColor=20BEFF" alt="Kaggle"/></a>
 
 </td>
 </tr>
 <tr>
+<td width="50%" valign="top">
+
+#### NandaTown Agent Testing
+My entry for the NandaHack x HCLTech SkillMD challenge, on NandaTown: a test harness for networks of AI agents. Give an agent a task, inject failures, and collect signed, replayable evidence of what happened.
+
+`Python` `FastAPI` `A2A` `Multi-Agent`
+
+<a href="https://github.com/Philippe012/nandatown"><img src="https://img.shields.io/badge/Open_repo-0F172A?style=flat-square&logo=github&logoColor=white" alt="Repo"/></a>
+
+</td>
 <td width="50%" valign="top">
 
 #### Listing Image Classifier
@@ -95,34 +130,6 @@ Screens property photos as they're uploaded. Trained on 58K images I labeled and
 `PyTorch` `CVAT` `OpenCV`
 
 <img src="https://img.shields.io/badge/accuracy-96%25-16A34A?style=flat-square" alt="Accuracy"/>
-
-</td>
-<td width="50%" valign="top">
-
-#### AfriCogniBench
-An 1,800-item benchmark that checks whether AI models know what they don't know. Built for Kaggle's *Measuring Progress Toward AGI*.
-
-`Benchmark Design` `Evaluation`
-
-<a href="https://www.kaggle.com/philippemugisha"><img src="https://img.shields.io/badge/Kaggle-0F172A?style=flat-square&logo=kaggle&logoColor=20BEFF" alt="Kaggle"/></a>
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-#### Fleet Risk Radar
-Turns 336K flight records into early warnings for maintenance. Anomaly detection plus Random Forest, on a Snowflake warehouse with Power BI on top.
-
-`Scikit-learn` `Snowflake` `MLflow` `Power BI`
-
-</td>
-<td width="50%" valign="top">
-
-#### AI for Farms
-**Avocado AI** gives smallholder farmers crop and disease advice in chat. **Girinka AI** forecasts cattle health for Rwanda's One Cow per Family program.
-
-`Transformers` `NLP` `Time-Series`
 
 </td>
 </tr>
@@ -151,6 +158,8 @@ Turns 336K flight records into early warnings for maintenance. Anomaly detection
   <br/>
   <img src="https://skillicons.dev/icons?i=react,nextjs,ts,cpp,postgres,docker,kubernetes,git&theme=dark&perline=8" alt="Engineering tools"/>
   <br/><br/>
+  <img src="https://img.shields.io/badge/CUDA-0F172A?style=flat-square&logo=nvidia&logoColor=76B900" alt="CUDA"/>
+  <img src="https://img.shields.io/badge/Nsight-0F172A?style=flat-square&logo=nvidia&logoColor=76B900" alt="Nsight"/>
   <img src="https://img.shields.io/badge/MCP-0F172A?style=flat-square" alt="MCP"/>
   <img src="https://img.shields.io/badge/LlamaIndex-0F172A?style=flat-square" alt="LlamaIndex"/>
   <img src="https://img.shields.io/badge/Hugging_Face-0F172A?style=flat-square&logo=huggingface&logoColor=FFD21E" alt="Hugging Face"/>
